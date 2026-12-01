@@ -1322,7 +1322,7 @@ h2.card-title { margin-top:0; }
 .project-index { background:#13234a; border:2px solid #6f8fd0; border-radius:16px; padding:1.5rem 2rem; margin-bottom:5.5rem; }
 .project-index-title { font-family:'Inter',sans-serif; font-size:1rem; font-weight:700; color:#ffffff; margin:0 0 0.75rem; letter-spacing:0.02em; }
 .project-index ol { list-style:none; margin:0; padding:0; display:grid; gap:0.35rem; }
-.project-index a { display:flex; align-items:center; gap:0.85rem; min-height:44px; padding:0.35rem 0.5rem; border-radius:10px; color:#ffffff; text-decoration:underline; text-decoration-color:rgba(255,255,255,0.45); text-underline-offset:3px; font-size:0.95rem; }
+.project-index a { display:flex; align-items:center; gap:0.85rem; min-height:44px; padding:0.35rem 0.5rem; border-radius:10px; color:#ffffff; text-decoration:none; font-size:0.95rem; }
 .project-index a:hover { background:rgba(74,143,255,0.18); text-decoration-color:#ffffff; }
 .project-index a:focus-visible { outline:3px solid #ffffff; outline-offset:2px; }
 .pi-num { flex:none; width:1.9rem; height:1.9rem; display:inline-flex; align-items:center; justify-content:center; border:2px solid #6f8fd0; border-radius:50%; font-size:0.8rem; font-weight:700; }
@@ -1362,6 +1362,7 @@ h2.card-title { margin-top:0; }
   .work-projects .section-inner > * { grid-column: 2; }
   .work-projects .project-index { grid-column: 1; grid-row: 1 / span 12; position: sticky; top: 88px; margin-bottom: 0; max-height: calc(100vh - 110px); overflow-y: auto; padding: 1.25rem; }
   .work-projects .project-index ol { display: grid; grid-template-columns: 1fr; gap: 0.15rem; }
+  .work-projects .project-index a { min-height: 40px; font-size: 0.9rem; line-height: 1.3; }
 }
 @media (min-width: 1100px) {
   .card-body { padding: 3rem 3.25rem; }
@@ -1371,6 +1372,7 @@ h2.card-title { margin-top:0; }
   .card-meta-row { gap: 3rem; }
 }
 </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -1413,15 +1415,15 @@ h2.card-title { margin-top:0; }
     <div class="project-index" role="navigation" aria-labelledby="project-index-title">
       <h2 id="project-index-title" class="project-index-title">Jump to a project</h2>
       <ol>
-        <li><a href="#case-lens"><span class="pi-num">1</span><span class="pi-text">Closing the Post-Fulfillment Support Gap in Contact Lens Care</span></a></li>
-        <li><a href="#case-dental"><span class="pi-num">2</span><span class="pi-text">Why People Put Off the Dentist</span></a></li>
-        <li><a href="#case-nike"><span class="pi-num">3</span><span class="pi-text">Rebuilding Customer Relevance: Interviews, Observation and a Diary Study</span></a></li>
-        <li><a href="#case-commuting"><span class="pi-num">4</span><span class="pi-text">What the Commuting Data Supports</span></a></li>
-        <li><a href="#case-ai"><span class="pi-num">5</span><span class="pi-text">Understanding Consumer Trust in AI-Based Eye-Health Tools</span></a></li>
-        <li><a href="#case-diary"><span class="pi-num">6</span><span class="pi-text">My Week in Moments: A Diary App for a Diary Study</span></a></li>
-        <li><a href="#case-moirai"><span class="pi-num">7</span><span class="pi-text">Moirai: Designing a Turn-Based Duel Screen for a Browser Game</span></a></li>
-        <li><a href="#case-badge"><span class="pi-num">8</span><span class="pi-text">Designing the Open House Name Badge</span></a></li>
-        <li><a href="#case-site"><span class="pi-num">9</span><span class="pi-text">Designing This Portfolio: From One Long Page to a Three-Page Site</span></a></li>
+        <li><a href="#case-lens" title="Closing the Post-Fulfillment Support Gap in Contact Lens Care"><span class="pi-num">1</span><span class="pi-text">Contact Lens Care Support</span></a></li>
+        <li><a href="#case-dental" title="Why People Put Off the Dentist"><span class="pi-num">2</span><span class="pi-text">Why People Put Off the Dentist</span></a></li>
+        <li><a href="#case-nike" title="Rebuilding Customer Relevance: Interviews, Observation and a Diary Study"><span class="pi-num">3</span><span class="pi-text">Nike Customer Relevance</span></a></li>
+        <li><a href="#case-commuting" title="What the Commuting Data Supports"><span class="pi-num">4</span><span class="pi-text">Commuting Data Story</span></a></li>
+        <li><a href="#case-ai" title="Understanding Consumer Trust in AI-Based Eye-Health Tools"><span class="pi-num">5</span><span class="pi-text">AI Eye-Health Trust</span></a></li>
+        <li><a href="#case-diary" title="My Week in Moments: A Diary App for a Diary Study"><span class="pi-num">6</span><span class="pi-text">Diary Study App</span></a></li>
+        <li><a href="#case-moirai" title="Moirai: Designing a Turn-Based Duel Screen for a Browser Game"><span class="pi-num">7</span><span class="pi-text">Moirai Duel Screen</span></a></li>
+        <li><a href="#case-badge" title="Designing the Open House Name Badge"><span class="pi-num">8</span><span class="pi-text">Open House Name Badge</span></a></li>
+        <li><a href="#case-site" title="Designing This Portfolio: From One Long Page to a Three-Page Site"><span class="pi-num">9</span><span class="pi-text">Portfolio Redesign</span></a></li>
       </ol>
     </div>
 
@@ -2719,7 +2721,7 @@ h2.card-title { margin-top:0; }
 // -- 2. CUSTOM CURSOR (dot + trailing ring + hover expand) --------------------
 (function() {
   // Only enable on devices with a fine pointer (mouse). Skip touch devices.
-  if (!window.matchMedia('(pointer: fine)').matches) return;
+  if (!window.matchMedia('(pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const style = document.createElement('style');
   style.textContent = `
@@ -2898,7 +2900,8 @@ h2.card-title { margin-top:0; }
   // Safety fallback: if elements still invisible after 2.5s (observer failed on mobile), force them all visible
   setTimeout(() => {
     document.querySelectorAll('.fade-in:not(.visible)').forEach(el => {
-      el.classList.add('visible');
+      // Only rescue elements already on screen (or passed); the rest reveal as you scroll
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.1) el.classList.add('visible');
     });
   }, 2500);
 })();
@@ -2974,53 +2977,66 @@ h2.card-title { margin-top:0; }
 })();
 
 
-// -- JUMP LIST: land exactly on the chosen project ----------------------------
+// -- ANCHOR ALIGNER: one controller for jump-list clicks and deep links ------
+// Only the latest request is active. It stops as soon as the page settles,
+// or as soon as you scroll, type, or click somewhere else.
 (function() {
-  const links = document.querySelectorAll('.project-index a[href^="#"]');
-  if (!links.length) return;
+  const root = document.documentElement;
+  let timer = null, current = null, savedBehavior = '';
   function offsetFor(el) {
+    // Layout position (ignores entrance-animation transforms), minus the scroll margin
     const m = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
-    return el.getBoundingClientRect().top + window.scrollY - m;
+    let y = 0, n = el;
+    while (n) { y += n.offsetTop; n = n.offsetParent; }
+    return y - m;
   }
-  links.forEach(a => a.addEventListener('click', e => {
+  function stop() {
+    if (timer) { clearInterval(timer); timer = null; }
+    if (current) { root.style.scrollBehavior = savedBehavior; current = null; }
+  }
+  function align(target) {
+    stop();
+    current = target;
+    savedBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    // Load every image first so heights stop changing under the scroll
+    document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
+    const go = () => {
+      if (current !== target) return false;
+      const y = offsetFor(target);
+      if (Math.abs(y - window.scrollY) > 1) window.scrollTo(0, y);
+      return Math.abs(y - window.scrollY) <= 1;
+    };
+    go();
+    [...document.images].filter(i => !i.complete).forEach(i => i.addEventListener('load', go, { once: true }));
+    let calm = 0, n = 0;
+    timer = setInterval(() => {
+      n++;
+      const loaded = [...document.images].every(i => i.complete);
+      if (go() && loaded) calm++; else calm = 0;
+      if (calm >= 5 || n >= 40) stop();
+    }, 150);
+  }
+  // Any user scroll input wins immediately
+  ['wheel', 'touchstart', 'keydown'].forEach(ev => window.addEventListener(ev, stop, { passive: true }));
+  window.addEventListener('mousedown', e => { if (!e.target.closest('.project-index a')) stop(); }, { passive: true });
+
+  document.querySelectorAll('.project-index a[href^="#"]').forEach(a => a.addEventListener('click', e => {
     const target = document.querySelector(a.getAttribute('href'));
     if (!target) return;
     e.preventDefault();
-    // Load every image first so heights stop changing under the scroll
-    document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
-    const root = document.documentElement;
-    const prev = root.style.scrollBehavior;
-    root.style.scrollBehavior = 'auto';
-    const go = () => window.scrollTo(0, offsetFor(target));
-    go();
-    // Re-align as images and fonts settle (about 2.5 seconds)
-    const imgs = [...document.images].filter(i => !i.complete);
-    imgs.forEach(i => i.addEventListener('load', go, { once: true }));
-    let n = 0;
-    const t = setInterval(() => { go(); if (++n >= 10) { clearInterval(t); root.style.scrollBehavior = prev; } }, 250);
+    align(target);
     history.replaceState(null, '', a.getAttribute('href'));
   }));
-})();
 
-
-// -- DEEP LINKS (work.html#case-xxx from the home page) ----------------------
-(function() {
-  const h = location.hash;
-  if (!/^#case-/.test(h)) return;
-  const target = document.querySelector(h);
-  if (!target) return;
-  document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
-  const root = document.documentElement, prev = root.style.scrollBehavior;
-  root.style.scrollBehavior = 'auto';
-  const go = () => {
-    const m = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
-    window.scrollTo(0, target.getBoundingClientRect().top + window.scrollY - m);
-  };
-  window.addEventListener('load', () => {
-    go(); let n = 0;
-    const t = setInterval(() => { go(); if (++n >= 10) { clearInterval(t); root.style.scrollBehavior = prev; } }, 250);
-  });
-  go();
+  // Deep links (work.html#case-xxx from the home page)
+  if (/^#case-/.test(location.hash)) {
+    const dt = document.querySelector(location.hash);
+    if (dt) {
+      align(dt);
+      window.addEventListener('load', () => { if (!timer) align(dt); });
+    }
+  }
 })();
 
 // -- 6b. FORCE SCROLL TO TOP ON LOAD (fixes mobile starting mid-page) ---------
@@ -3119,5 +3135,6 @@ h2.card-title { margin-top:0; }
   }
 })();
 </script>
+<script src="motion.js" defer></script>
 </body>
 </html>
