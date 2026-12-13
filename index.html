@@ -1548,6 +1548,7 @@ nav {
 a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3d99 !important; box-shadow: none !important; }
 .hero { background: linear-gradient(135deg, #08122a 0%, #0b1d48 40%, #0b2255 72%, #0a2258 100%); }
 </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -1591,7 +1592,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
     </div>
     <div class="hero-stats">
       <div class="hero-stat hero-stat-feature">
-        <div class="num">120<span>+</span></div>
+        <div class="num">121<span>+</span></div>
         <div class="lbl">Research Participants</div>
         <div class="sub">Surveys, interviews and usability tests across 5 studies</div>
       </div>
@@ -1653,8 +1654,8 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
         <div class="preview-body">
         <div class="preview-type">UX Research &middot; Qualitative &middot; HF780</div>
         <h3 class="preview-title">Helping Families Start the IEP Process</h3>
-        <p class="preview-desc">Four interviews and eight themes led to a primer kit, three service tiers and a clickable parent portal for a special-education advocate.</p>
-        <div class="preview-stats"><div class="preview-stat"><span class="pstat-num">4</span><span class="pstat-lbl">Interviews</span></div><div class="preview-stat"><span class="pstat-num">8</span><span class="pstat-lbl">Themes</span></div><div class="preview-stat"><span class="pstat-num">3</span><span class="pstat-lbl">Service tiers</span></div></div>
+        <p class="preview-desc">Five interviews and eight themes led to a primer kit, three service tiers and a clickable parent portal for Amy, a special-education advocate.</p>
+        <div class="preview-stats"><div class="preview-stat"><span class="pstat-num">5</span><span class="pstat-lbl">Interviews</span></div><div class="preview-stat"><span class="pstat-num">8</span><span class="pstat-lbl">Themes</span></div><div class="preview-stat"><span class="pstat-num">3</span><span class="pstat-lbl">Service tiers</span></div></div>
         <div class="preview-link">View full case study &rarr;</div>
         </div>
       </a>
@@ -1971,7 +1972,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
   // Safety fallback: if elements still invisible after 2.5s (observer failed on mobile), force them all visible
   setTimeout(() => {
     document.querySelectorAll('.fade-in:not(.visible)').forEach(el => {
-      el.classList.add('visible');
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.1) el.classList.add('visible');
     });
   }, 2500);
 })();
@@ -1979,7 +1980,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 // -- 5. COUNTER ANIMATION ON HERO STATS ---------------------------------------
 (function() {
   const counters = [
-    { el: null, target: 120, suffix: '+', prefix: '' },
+    { el: null, target: 121, suffix: '+', prefix: '' },
     { el: null, target: 12, suffix: '', prefix: '' },
   ];
   const statNums = document.querySelectorAll('.hero-stat .num');
@@ -2160,5 +2161,6 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 })();
 </script>
 
+<script src="motion.js" defer></script>
 </body>
 </html>

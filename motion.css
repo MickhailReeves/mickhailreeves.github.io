@@ -1,0 +1,45 @@
+/* Motion system, inspired by Samsung One UI motion principles:
+   motion shows depth, makes cause and effect clear, and feels physical.
+   Curves are sampled from a damped spring model. */
+:root {
+  --spring: cubic-bezier(0.34, 1.28, 0.64, 1);
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@supports (transition-timing-function: linear(0, 1)) {
+  :root { --spring: linear(0, 0.0222, 0.0792, 0.159, 0.2517, 0.3498, 0.4478, 0.5414, 0.6281, 0.706, 0.7745, 0.8332, 0.8824, 0.9228, 0.9551, 0.9802, 0.9991, 1.0127, 1.022, 1.0277, 1.0307, 1.0315, 1.0308, 1.029, 1.0265, 1.0236, 1.0205, 1.0174, 1.0144, 1.0117, 1.0092, 1.0071, 1.0052, 1.0037, 1); --spring-bouncy: linear(0, 0.0447, 0.1579, 0.3106, 0.479, 0.6442, 0.7932, 0.918, 1.0147, 1.083, 1.1251, 1.1447, 1.1466, 1.1356, 1.1161, 1.0923, 1.0673, 1.0436, 1.0229, 1.0061, 0.9934, 0.9849, 0.98, 0.9782, 0.9788, 0.981, 0.9842, 0.9878, 0.9915, 0.9948, 0.9977, 0.9999, 1.0015, 1.0026, 1); }
+}
+html .fade-in { opacity: 0; transform: translateY(40px) scale(0.96); transform-origin: 50% 0; transition: opacity 0.5s var(--ease-out), transform 0.95s var(--spring); }
+html .fade-in.visible { opacity: 1; transform: none; }
+html .fade-in-left { opacity: 0; transform: translateX(-36px) scale(0.97); transition: opacity 0.5s var(--ease-out), transform 0.95s var(--spring); }
+html .fade-in-left.visible { opacity: 1; transform: none; }
+.m-in { opacity: 0; transform: translateY(32px) scale(0.965); transition: opacity 0.5s var(--ease-out), transform 0.9s var(--spring); }
+.m-in.m-on { opacity: 1; transform: none; }
+.preview-card, .addl-work-card, .btn-primary, .btn-ghost, .project-index a, .tag, .nav-links a, .finding-item { -webkit-tap-highlight-color: transparent; }
+html .preview-card, html .btn-primary, html .btn-ghost, html .project-index a, html .addl-work-card {
+  transition-property: transform, background-color, border-color, box-shadow, color;
+  transition-duration: 0.55s, 0.2s, 0.2s, 0.3s, 0.2s;
+  transition-timing-function: var(--spring-bouncy), ease, ease, ease, ease;
+}
+html .preview-card:active { transform: translateY(-1px) scale(0.975); transition-duration: 0.12s, 0.2s, 0.2s, 0.3s, 0.2s; }
+html .btn-primary:active, html .btn-ghost:active { transform: scale(0.95); transition-duration: 0.1s, 0.2s, 0.2s, 0.3s, 0.2s; }
+html .project-index a:active { transform: scale(0.97); transition-duration: 0.1s, 0.2s, 0.2s, 0.3s, 0.2s; }
+.project-index ol { position: relative; }
+.pi-pill { display: none; }
+@media (min-width: 1280px) {
+  .project-index ol > li { position: relative; z-index: 1; }
+  .pi-pill { display: block; position: absolute; left: 0; right: 0; top: 0; height: 44px; z-index: 0; border-radius: 10px; background: rgba(74, 143, 255, 0.24); box-shadow: inset 0 0 0 1px rgba(120, 175, 255, 0.45); opacity: 0; transform: translateY(0); transition: transform 0.7s var(--spring), height 0.5s var(--spring), opacity 0.3s ease; pointer-events: none; }
+  .pi-pill.on { opacity: 1; }
+  .project-index a[aria-current="true"] { background: transparent; }
+}
+@keyframes m-arrive {
+  0%   { transform: scale(0.982); outline: 3px solid rgba(74,143,255,0.7); outline-offset: 10px; }
+  100% { transform: scale(1);     outline: 3px solid rgba(74,143,255,0);   outline-offset: 24px; }
+}
+.project-card.m-arrive { animation: m-arrive 1.1s var(--spring); }
+.impact-pct, .stat-num { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+  html .fade-in, html .fade-in-left, .m-in { opacity: 1 !important; transform: none !important; }
+  .pi-pill { transition: none; }
+}

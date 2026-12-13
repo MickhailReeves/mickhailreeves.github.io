@@ -1446,6 +1446,7 @@ nav {
 a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3d99 !important; box-shadow: none !important; }
 .hero { background: linear-gradient(135deg, #08122a 0%, #0b1d48 40%, #0b2255 72%, #0a2258 100%); }
 </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -1860,7 +1861,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
   // Safety fallback: if elements still invisible after 2.5s (observer failed on mobile), force them all visible
   setTimeout(() => {
     document.querySelectorAll('.fade-in:not(.visible)').forEach(el => {
-      el.classList.add('visible');
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.1) el.classList.add('visible');
     });
   }, 2500);
 })();
@@ -2384,5 +2385,6 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 })();
 </script>
 
+<script src="motion.js" defer></script>
 </body>
 </html>
