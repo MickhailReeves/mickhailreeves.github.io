@@ -1360,7 +1360,7 @@ h2.card-title { margin-top:0; }
 @media (min-width: 1280px) {
   .work-projects .section-inner { display: grid; grid-template-columns: 270px minmax(0, 1fr); column-gap: 3.5rem; align-items: start; }
   .work-projects .section-inner > * { grid-column: 2; }
-  .work-projects .project-index { grid-column: 1; grid-row: 1 / span 12; position: sticky; top: 88px; margin-bottom: 0; max-height: calc(100vh - 110px); overflow-y: auto; padding: 1.25rem; }
+  .work-projects .project-index { grid-column: 1; grid-row: 1 / span 14; position: sticky; top: 88px; margin-bottom: 0; max-height: calc(100vh - 110px); overflow-y: auto; padding: 1.25rem; }
   .work-projects .project-index ol { display: grid; grid-template-columns: 1fr; gap: 0.15rem; }
   .work-projects .project-index a { min-height: 40px; font-size: 0.9rem; line-height: 1.3; }
 }
@@ -1515,7 +1515,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
     <a href="index.html" class="back-link">&larr; Back to home</a>
     <div class="work-eyebrow">Case Studies</div>
     <h1 class="work-title">Selected work</h1>
-    <p class="work-desc">Twelve projects spanning UX research, accessible prototype design, data-driven communication, game UX, event design, a diary study app, a mixed-methods customer research study, and the design of this portfolio. Each includes full process, methods, and outcomes.</p>
+    <p class="work-desc">Fourteen projects: client research at Bentley&rsquo;s User Experience Center, UX research studies, accessible prototypes, a data story, game UX, event design and this portfolio. Confidential client work shows my role and methods only.</p>
   </div>
 </div>
 
@@ -1525,23 +1525,25 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
       <h2 id="project-index-title" class="project-index-title">Jump to a project</h2>
       <ol>
         <li><a href="#case-lens" title="Closing the Post-Fulfillment Support Gap in Contact Lens Care"><span class="pi-num">1</span><span class="pi-text">Contact Lens Care Support</span></a></li>
-        <li><a href="#case-transport" title="A Transportation Hub for Bentley"><span class="pi-num">2</span><span class="pi-text">Bentley Transportation Hub</span></a></li>
-        <li><a href="#case-dental" title="Why People Put Off the Dentist"><span class="pi-num">3</span><span class="pi-text">Why People Put Off the Dentist</span></a></li>
-        <li><a href="#case-catling" title="Helping Families Start the IEP Process"><span class="pi-num">4</span><span class="pi-text">Catling Advocacy Parent Portal</span></a></li>
-        <li><a href="#case-nike" title="Rebuilding Customer Relevance: Interviews, Observation and a Diary Study"><span class="pi-num">5</span><span class="pi-text">Nike Customer Relevance</span></a></li>
-        <li><a href="#case-commuting" title="What the Commuting Data Supports"><span class="pi-num">6</span><span class="pi-text">Commuting Data Story</span></a></li>
-        <li><a href="#case-badavas" title="Finding a Class Sponsor"><span class="pi-num">7</span><span class="pi-text">Find a Class Sponsor</span></a></li>
-        <li><a href="#case-ai" title="Understanding Consumer Trust in AI-Based Eye-Health Tools"><span class="pi-num">8</span><span class="pi-text">AI Eye-Health Trust</span></a></li>
-        <li><a href="#case-diary" title="My Week in Moments: A Diary App for a Diary Study"><span class="pi-num">9</span><span class="pi-text">Diary Study App</span></a></li>
-        <li><a href="#case-moirai" title="Moirai: Designing a Turn-Based Duel Screen for a Browser Game"><span class="pi-num">10</span><span class="pi-text">Moirai Duel Screen</span></a></li>
-        <li><a href="#case-badge" title="Designing the Open House Name Badge"><span class="pi-num">11</span><span class="pi-text">Open House Name Badge</span></a></li>
-        <li><a href="#case-site" title="Designing This Portfolio: From One Long Page to a Three-Page Site"><span class="pi-num">12</span><span class="pi-text">Portfolio Redesign</span></a></li>
+        <li><a href="#case-oss" title="Student Engagement Tracking and AI: Research for the Office of Student Success"><span class="pi-num">2</span><span class="pi-text">Office of Student Success Study</span></a></li>
+        <li><a href="#case-modules" title="Usability Testing for Business Workflow Modules"><span class="pi-num">3</span><span class="pi-text">Business Modules Usability Tests</span></a></li>
+        <li><a href="#case-transport" title="A Transportation Hub for Bentley"><span class="pi-num">4</span><span class="pi-text">Bentley Transportation Hub</span></a></li>
+        <li><a href="#case-dental" title="Why People Put Off the Dentist"><span class="pi-num">5</span><span class="pi-text">Why People Put Off the Dentist</span></a></li>
+        <li><a href="#case-catling" title="Helping Families Start the IEP Process"><span class="pi-num">6</span><span class="pi-text">Catling Advocacy Parent Portal</span></a></li>
+        <li><a href="#case-nike" title="Rebuilding Customer Relevance: Interviews, Observation and a Diary Study"><span class="pi-num">7</span><span class="pi-text">Nike Customer Relevance</span></a></li>
+        <li><a href="#case-commuting" title="What the Commuting Data Supports"><span class="pi-num">8</span><span class="pi-text">Commuting Data Story</span></a></li>
+        <li><a href="#case-badavas" title="Finding a Class Sponsor"><span class="pi-num">9</span><span class="pi-text">Find a Class Sponsor</span></a></li>
+        <li><a href="#case-ai" title="Understanding Consumer Trust in AI-Based Eye-Health Tools"><span class="pi-num">10</span><span class="pi-text">AI Eye-Health Trust</span></a></li>
+        <li><a href="#case-diary" title="My Week in Moments: A Diary App for a Diary Study"><span class="pi-num">11</span><span class="pi-text">Diary Study App</span></a></li>
+        <li><a href="#case-moirai" title="Moirai: Designing a Turn-Based Duel Screen for a Browser Game"><span class="pi-num">12</span><span class="pi-text">Moirai Duel Screen</span></a></li>
+        <li><a href="#case-badge" title="Designing the Open House Name Badge"><span class="pi-num">13</span><span class="pi-text">Open House Name Badge</span></a></li>
+        <li><a href="#case-site" title="Designing This Portfolio: From One Long Page to a Three-Page Site"><span class="pi-num">14</span><span class="pi-text">Portfolio Redesign</span></a></li>
       </ol>
     </div>
 
     <div class="project-card" id="case-lens" role="article" aria-labelledby="case-lens-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 1 of 12</span><span class="card-type-text">UX Research &middot; End-to-End Project</span></div>
+        <div class="card-type"><span class="card-num">Project 1 of 14</span><span class="card-type-text">UX Research &middot; End-to-End Project</span></div>
         <div class="card-badge">Team Lead</div>
       </div>
       <div class="card-body">
@@ -1557,7 +1559,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="headline-impact">
           <div class="result-label">Result</div>
-          <div class="result-statement">Designed and validated a support hub prototype that closed a research-confirmed trust gap: 91% of wearers trust their eye care provider most, but only 16% were reaching one when problems came up. In usability testing, 5 of 5 testers rated their likelihood to use the hub 5/5 when their eye care provider introduced it (8 testers overall).</div>
+          <div class="result-statement">Designed and tested a support hub prototype aimed at a trust gap the research confirmed: 91% of wearers trust their eye care provider most, but only 16% were reaching one when problems came up. In usability testing, 5 of 5 testers rated their likelihood to use the hub 5/5 when their eye care provider introduced it (8 testers overall).</div>
           <div class="impact-row">
             <div class="impact-box"><div class="impact-pct">91%</div><div class="impact-desc">ranked their eye care provider as the most trusted source of support</div></div>
             <div class="impact-box"><div class="impact-pct">5 of 5</div><div class="impact-desc">testers rated platform likelihood 5/5 when their eye care provider introduced it</div></div>
@@ -1567,7 +1569,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Project Overview</div>
-          <p>The client, a leading vision care company, needed to understand where new and returning contact lens wearers struggled most after their lenses arrived. Existing support materials existed but were not being found or used at the moments users needed them. Our team applied a three-phase Learn &rarr; Build &rarr; Test process, moving from broad exploratory research through mid-fidelity prototype development and unmoderated usability testing.</p>
+          <p>The client, a national vision care company, needed to understand where new and returning contact lens wearers struggled most after their lenses arrived. Support materials existed but were not being found or used at the moments users needed them. Our team applied a three-phase Learn &rarr; Build &rarr; Test process, moving from broad exploratory research through mid-fidelity prototype development and unmoderated usability testing.</p>
         </div>
 
         <div class="card-section">
@@ -1717,7 +1719,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Prototype - Resource Hub Design</div>
-          <p>Research findings were translated into a mid-fidelity web prototype: a branded support hub integrated into the client's digital platform. The hub surfaced five core components validated through usability testing.</p>
+          <p>Research findings were translated into a mid-fidelity web prototype: a branded support hub integrated into the client's digital platform. The hub has five core components, each tested with users.</p>
           <div class="prototype-showcase">
             <div class="browser-bar">
               <div class="browser-dot" style="background:#ff5f57;"></div>
@@ -1777,9 +1779,81 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <!-- CASE STUDY: DENTAL -->
 
+    <div class="project-card" id="case-oss" role="article" aria-labelledby="case-oss-title">
+      <div class="card-top-bar">
+        <div class="card-type"><span class="card-num">Project 2 of 14</span><span class="card-type-text">UX Research &middot; Bentley User Experience Center</span></div>
+        <div class="card-badge">Team Project</div>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title" id="case-oss-title">Student Engagement Tracking and AI: Research for Bentley&rsquo;s Office of Student Success</h2>
+        <div class="card-subtitle">Focus groups, interviews and a staff brainstorm for an ongoing campus study</div>
+
+        <div class="card-meta-row"><div class="meta-cell"><div class="lbl">Client</div><div class="val">Bentley University Office of Student Success</div></div><div class="meta-cell"><div class="lbl">Organization</div><div class="val">Bentley User Experience Center (UXC)</div></div><div class="meta-cell"><div class="lbl">Role</div><div class="val">UX researcher on a UXC team</div></div><div class="meta-cell"><div class="lbl">Methods</div><div class="val">Focus groups, interviews, tool review, brainstorm session</div></div><div class="meta-cell"><div class="lbl">Timeline</div><div class="val">October 2026 to present</div></div></div>
+
+        <div class="headline-impact">
+          <div class="result-label">Result</div>
+          <div class="result-statement">Our team ran 2 focus groups with 16 participants in total and 4 one-on-one interviews for a study on undergraduate student engagement tracking and AI. I compiled a review of Power BI&rsquo;s design capabilities and helped run a brainstorm session between the UXC and Bentley staff.</div>
+          <div class="impact-row"><div class="impact-box"><div class="impact-pct">16</div><div class="impact-desc">participants across 2 focus groups</div></div><div class="impact-box"><div class="impact-pct">4</div><div class="impact-desc">one-on-one interviews</div></div><div class="impact-box"><div class="impact-pct">1</div><div class="impact-desc">brainstorm session with UXC and Bentley staff</div></div></div>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">Project Overview</div>
+          <p>The Office of Student Success is studying how to track undergraduate student engagement and where AI could support that work. The UXC is supporting the research. The study is ongoing, and its findings are confidential, so this case study covers my part of the process only.</p>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">What I Did</div>
+          <p>I was part of the team that held 2 focus groups (16 participants in total) and 4 one-on-one interviews. I compiled information on Power BI&rsquo;s design capabilities to inform how the work could be presented to staff. I also helped hold a brainstorm session between the UXC and Bentley staff.</p>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">Confidentiality</div>
+          <p>Findings, data and screens from this project are confidential and are not shown here.</p>
+        </div>
+
+        <div class="tag-list"><span class="tag">Focus Groups</span><span class="tag">Interviews</span><span class="tag">Power BI</span><span class="tag">Workshop Facilitation</span><span class="tag">Higher Education</span></div>
+      </div>
+    </div>
+
+    <div class="project-card" id="case-modules" role="article" aria-labelledby="case-modules-title">
+      <div class="card-top-bar">
+        <div class="card-type"><span class="card-num">Project 3 of 14</span><span class="card-type-text">Usability Testing &middot; Bentley User Experience Center</span></div>
+        <div class="card-badge">Client Project &middot; Under NDA</div>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title" id="case-modules-title">Usability Testing for Business Workflow Modules</h2>
+        <div class="card-subtitle">Testing tools and analytics modules built to fit into, or replace, a business&rsquo;s workflow</div>
+
+        <div class="card-meta-row"><div class="meta-cell"><div class="lbl">Client</div><div class="val">Company name withheld (NDA)</div></div><div class="meta-cell"><div class="lbl">Organization</div><div class="val">Bentley User Experience Center (UXC)</div></div><div class="meta-cell"><div class="lbl">Role</div><div class="val">UX researcher</div></div><div class="meta-cell"><div class="lbl">Methods</div><div class="val">Usability testing, analysis, stakeholder presentations</div></div><div class="meta-cell"><div class="lbl">Timeline</div><div class="val">October 2026 to present</div></div></div>
+
+        <div class="headline-impact">
+          <div class="result-label">Result</div>
+          <div class="result-statement">I ran about 12 usability tests, analyzed the data and built a slide deck of findings. I presented 2 rounds of findings to the stakeholder, and that work set up a third round of usability testing.</div>
+          <div class="impact-row"><div class="impact-box"><div class="impact-pct">12</div><div class="impact-desc">usability test sessions (approximately)</div></div><div class="impact-box"><div class="impact-pct">2</div><div class="impact-desc">rounds of findings presented to the stakeholder</div></div><div class="impact-box"><div class="impact-pct">3rd</div><div class="impact-desc">round of testing set up from the findings</div></div></div>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">Project Overview</div>
+          <p>A company is designing business modules that give businesses helpful tools and analytics, built to slot into their current workflow or replace parts of it. The UXC is testing the modules with users.</p>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">What I Did</div>
+          <p>I ran about 12 usability tests, analyzed the results, and put together a slide deck of findings. I presented two rounds of findings to the stakeholder, which led to a third round of usability tests.</p>
+        </div>
+
+        <div class="card-section">
+          <div class="card-section-title">Confidentiality</div>
+          <p>This project is under a non-disclosure agreement, so the client&rsquo;s name, the product, and the findings are not shown here.</p>
+        </div>
+
+        <div class="tag-list"><span class="tag">Usability Testing</span><span class="tag">Data Analysis</span><span class="tag">Stakeholder Presentations</span><span class="tag">Slide Deck Design</span><span class="tag">Client Work</span></div>
+      </div>
+    </div>
+
     <div class="project-card" id="case-transport" role="article" aria-labelledby="case-transport-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 2 of 12</span><span class="card-type-text">Web Prototype &middot; Accessibility &middot; HF770 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 4 of 14</span><span class="card-type-text">Web Prototype &middot; Accessibility &middot; HF770 Coursework</span></div>
         <div class="card-badge">Group + Individual Work</div>
       </div>
       <div class="card-body">
@@ -1839,7 +1913,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-dental" role="article" aria-labelledby="case-dental-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 3 of 12</span><span class="card-type-text">UX Research &middot; Interview Study</span></div>
+        <div class="card-type"><span class="card-num">Project 5 of 14</span><span class="card-type-text">UX Research &middot; Interview Study</span></div>
         <div class="card-badge">Team of 4</div>
       </div>
       <div class="card-body">
@@ -1967,7 +2041,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-catling" role="article" aria-labelledby="case-catling-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 4 of 12</span><span class="card-type-text">UX Research &middot; Qualitative &middot; HF780 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 6 of 14</span><span class="card-type-text">UX Research &middot; Qualitative &middot; HF780 Coursework</span></div>
         <div class="card-badge">Group Project</div>
       </div>
       <div class="card-body">
@@ -2026,7 +2100,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-nike" role="article" aria-labelledby="case-nike-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 5 of 12</span><span class="card-type-text">UX Research &middot; Mixed Methods &middot; HF780 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 7 of 14</span><span class="card-type-text">UX Research &middot; Mixed Methods &middot; HF780 Coursework</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2073,7 +2147,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Step 3: Diary Study</div>
-          <p>To see the same question another way, the diary never named the brand. One participant kept a six-day diary in the app I built (project 9), and I interviewed her before and after, asking about the brand only near the end. I coded her seven entries and both transcripts into 14 codes and six themes.</p>
+          <p>To see the same question another way, the diary never named the brand. One participant kept a six-day diary in the app I built (project 11), and I interviewed her before and after, asking about the brand only near the end. I coded her seven entries and both transcripts into 14 codes and six themes.</p>
           <div class="findings-list">
             <div class="finding-item"><div class="finding-num">1</div><div class="finding-text"><strong>The brand is trusted, but it no longer feels special</strong><span>She called it reliable, but it was not in her brand list or any of her entries.</span></div></div>
             <div class="finding-item"><div class="finding-num">2</div><div class="finding-text"><strong>Her week is built around things she does</strong><span>Basketball, the gym and music feel like her, not a brand. She buys on price, speed and reviews from people she trusts.</span></div></div>
@@ -2103,7 +2177,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-commuting" role="article" aria-labelledby="case-commuting-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 6 of 12</span><span class="card-type-text">Data Story &middot; Sponsored Research</span></div>
+        <div class="card-type"><span class="card-num">Project 8 of 14</span><span class="card-type-text">Data Story &middot; Sponsored Research</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2215,14 +2289,14 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-badavas" role="article" aria-labelledby="case-badavas-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 7 of 12</span><span class="card-type-text">Service Design &middot; Design Challenge &middot; HF775 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 9 of 14</span><span class="card-type-text">Service Design &middot; Design Challenge &middot; HF775 Coursework</span></div>
         <div class="card-badge">Team of Four</div>
       </div>
       <div class="card-body">
         <h2 class="card-title" id="case-badavas-title">Finding a Class Sponsor: Supporting Faculty Who Run Client Projects</h2>
         <div class="card-subtitle">A centralized sponsor database for Bentley&rsquo;s Badavas Center</div>
 
-        <div class="card-meta-row"><div class="meta-cell"><div class="lbl">Context</div><div class="val">HF775 (Bentley) Design Challenge for the Badavas Center</div></div><div class="meta-cell"><div class="lbl">Team</div><div class="val">Cohort B: Alex Chea, Brigitte Perrin, Jude Hubbs and me</div></div><div class="meta-cell"><div class="lbl">Role</div><div class="val">Research, wireframes and the coded prototype</div></div><div class="meta-cell"><div class="lbl">Tools</div><div class="val">Figma, TypeScript, CSS</div></div></div>
+        <div class="card-meta-row"><div class="meta-cell"><div class="lbl">Context</div><div class="val">HF775 (Bentley) Design Challenge for the Badavas Center</div></div><div class="meta-cell"><div class="lbl">Team</div><div class="val">Cohort B: Alex Chea, Brigitte Perrin, Jude Hubbs and me</div></div><div class="meta-cell"><div class="lbl">Role</div><div class="val">Research, wireframes, and the prototype (with a teammate)</div></div><div class="meta-cell"><div class="lbl">Tools</div><div class="val">Figma, TypeScript, CSS</div></div></div>
 
         <div class="headline-impact">
           <div class="result-label">Result</div>
@@ -2242,25 +2316,27 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Wireframes and Prototype</div>
-          <p>I drew low-fidelity wireframes in Figma for a &ldquo;Find a Class Sponsor&rdquo; section (database, submit, request and status screens), then built a clickable prototype in TypeScript and CSS. It uses a generic university brand and made-up sponsors, so no real organization appears.</p>
+          <p>I drew low-fidelity wireframes in Figma for a &ldquo;Find a Class Sponsor&rdquo; section (database, submit, request and status screens). A teammate and I then built a clickable prototype in TypeScript and CSS with Bentley branding and made-up sponsors. It adds a Badavas Center staff view where faculty requests land, sponsor ratings, and Falcon Forum, a Q&amp;A space where professors approve student questions before sponsors see them.</p>
         </div>
 
         <div class="card-section">
           <div class="card-section-title">Screenshots of the Prototype</div>
-<div class="shot-carousel" role="group" aria-roledescription="carousel" aria-label="Screenshots of the find-a-class-sponsor prototype" data-carousel>
-          <figure class="shot-stage" data-i="0"><img decoding="async" src="hf775_shot1.jpg" alt="Find a Class Sponsor page explaining what a sponsor is and how the process works in four steps." width="1280" height="800"><figcaption>Landing page: what a sponsor is and how it works.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="1"><img decoding="async" src="hf775_shot2.jpg" alt="Log in dialog over the Find a Class Sponsor page offering single sign-on." width="1280" height="800" loading="lazy"><figcaption>Sign-in gate for the database.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="2"><img decoding="async" src="hf775_shot3.jpg" alt="Sponsor database table with search, filters and availability tags." width="1280" height="800" loading="lazy"><figcaption>Sponsor database with search, filters and availability.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="3"><img decoding="async" src="hf775_shot4.jpg" alt="Sponsor profile page with project ideas, topics and a request panel." width="1280" height="800" loading="lazy"><figcaption>Sponsor profile with project ideas and a request panel.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="4"><img decoding="async" src="hf775_shot5.jpg" alt="Request Sponsor form with course details and a what-happens-next panel." width="1280" height="800" loading="lazy"><figcaption>Request form.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="5"><img decoding="async" src="hf775_shot6.jpg" alt="Submit a Sponsor form with organization, contact and relationship fields." width="1280" height="800" loading="lazy"><figcaption>Nominate a sponsor.</figcaption></figure>
-          <figure class="shot-stage" hidden data-i="6"><img decoding="async" src="hf775_shot7.jpg" alt="My Requests and Submissions page with progress trackers for each request." width="1280" height="800" loading="lazy"><figcaption>Status tracker for requests and submissions.</figcaption></figure>
+<div class="shot-carousel" role="group" aria-roledescription="carousel" aria-label="Screenshots of the Class Sponsors prototype" data-carousel>
+          <figure class="shot-stage" data-i="0"><img decoding="async" src="hf775_shot1.jpg" alt="Bentley Badavas Center Programs and Partnerships page with a featured Class Sponsors card." width="1280" height="800"><figcaption>Entry point: a Class Sponsors card on the Badavas Center&rsquo;s Programs and Partnerships page.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="1"><img decoding="async" src="hf775_shot2.jpg" alt="Find a Class Sponsor page explaining what a class sponsor does, with three photo cards." width="1280" height="800" loading="lazy"><figcaption>Find a Class Sponsor: what a sponsor does, before faculty log in.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="2"><img decoding="async" src="hf775_shot3.jpg" alt="Portal home welcoming a faculty member with three paths: Sponsor Database, Submit a Sponsor and Falcon Forum." width="1280" height="800" loading="lazy"><figcaption>Portal home with three paths.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="3"><img decoding="async" src="hf775_shot4.jpg" alt="Sponsor database table with search, filters, ratings and availability." width="1280" height="800" loading="lazy"><figcaption>Sponsor database with search, filters, ratings and availability.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="4"><img decoding="async" src="hf775_shot5.jpg" alt="Sponsor profile with project ideas, topics and the status of the faculty member&rsquo;s request." width="1280" height="800" loading="lazy"><figcaption>Sponsor profile and request status.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="5"><img decoding="async" src="hf775_shot6.jpg" alt="Submit a Sponsor form with organization and contact fields and a review process panel." width="1280" height="800" loading="lazy"><figcaption>Nominate a sponsor for the Center to review.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="6"><img decoding="async" src="hf775_shot7.jpg" alt="My Requests and Submissions page with a progress tracker for each item." width="1280" height="800" loading="lazy"><figcaption>Status tracker for requests and submissions.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="7"><img decoding="async" src="hf775_shot8.jpg" alt="Falcon Forum, a chat-style Q and A space where students post questions about a class sponsor." width="1280" height="800" loading="lazy"><figcaption>Falcon Forum: students ask questions, professors approve them, sponsors reply.</figcaption></figure>
+          <figure class="shot-stage" hidden data-i="8"><img decoding="async" src="hf775_shot9.jpg" alt="Badavas Center staff review queue with counts by phase and a list of items to review." width="1280" height="800" loading="lazy"><figcaption>Badavas Center staff view: the review queue that faculty actions feed into.</figcaption></figure>
           <div class="shot-controls">
             <button type="button" class="shot-btn" data-prev aria-label="Previous screenshot">&larr; Previous</button>
-            <span class="shot-count" aria-live="polite" data-count>1 of 7</span>
+            <span class="shot-count" aria-live="polite" data-count>1 of 9</span>
             <button type="button" class="shot-btn" data-next aria-label="Next screenshot">Next &rarr;</button>
           </div>
-          <div class="shot-dots"><button type="button" class="shot-dot" aria-label="Show screenshot 1" aria-current="true"></button><button type="button" class="shot-dot" aria-label="Show screenshot 2"></button><button type="button" class="shot-dot" aria-label="Show screenshot 3"></button><button type="button" class="shot-dot" aria-label="Show screenshot 4"></button><button type="button" class="shot-dot" aria-label="Show screenshot 5"></button><button type="button" class="shot-dot" aria-label="Show screenshot 6"></button><button type="button" class="shot-dot" aria-label="Show screenshot 7"></button></div>
+          <div class="shot-dots"><button type="button" class="shot-dot" aria-label="Show screenshot 1" aria-current="true"></button><button type="button" class="shot-dot" aria-label="Show screenshot 2"></button><button type="button" class="shot-dot" aria-label="Show screenshot 3"></button><button type="button" class="shot-dot" aria-label="Show screenshot 4"></button><button type="button" class="shot-dot" aria-label="Show screenshot 5"></button><button type="button" class="shot-dot" aria-label="Show screenshot 6"></button><button type="button" class="shot-dot" aria-label="Show screenshot 7"></button><button type="button" class="shot-dot" aria-label="Show screenshot 8"></button><button type="button" class="shot-dot" aria-label="Show screenshot 9"></button></div>
         </div>
         </div>
 
@@ -2275,7 +2351,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-ai" role="article" aria-labelledby="case-ai-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 8 of 12</span><span class="card-type-text">UX Research &middot; AI Tool Evaluation</span></div>
+        <div class="card-type"><span class="card-num">Project 10 of 14</span><span class="card-type-text">UX Research &middot; AI Tool Evaluation</span></div>
         <div class="card-badge">Research Study</div>
       </div>
       <div class="card-body">
@@ -2304,7 +2380,6 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
         <div class="card-section">
           <div class="card-section-title">Problem Statement</div>
           <p>AI tools are becoming increasingly embedded in consumer eye care, appearing in online symptom checkers, in-office kiosks, AI-generated health reports, home vision test apps, and remote exam platforms. Despite their growing presence, many consumers feel confused about how these tools work, uncertain about result accuracy, and skeptical about whether to act on AI-generated guidance.</p>
-          <p>This study focused on identifying exactly where confusion and mistrust arise across these touchpoints, and what design and communication decisions make the difference between an experience that builds confidence and one that causes patients to disengage.</p>
         </div>
 
         <div class="card-section">
@@ -2332,11 +2407,6 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
               </div>
             </div>
           </div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-title">Why This Work Matters</div>
-          <p>As AI moves into consumer health, a new UX problem shows up: not whether an interface is usable, but whether users can judge how far to trust what the system tells them. An AI symptom checker that users dismiss as unreliable provides no value. One they over-trust can delay care. The design challenge is calibration, not only clarity.</p>
         </div>
 
         <div class="card-section">
@@ -2394,7 +2464,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-diary" role="article" aria-labelledby="case-diary-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 9 of 12</span><span class="card-type-text">Research Tool &middot; Side Project &middot; HF780 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 11 of 14</span><span class="card-type-text">Research Tool &middot; Side Project &middot; HF780 Coursework</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2420,7 +2490,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Project Overview</div>
-          <p>For HF780 I planned a diary study as part of a case on how a brand can rebuild its relevance with customers. A diary study asks people to record moments from their own lives over several days, so it shows everyday context that a single interview cannot. The risk is that a diary is a chore. If it is hard to open or confusing, people stop answering.</p>
+          <p>For HF780 I planned a diary study as part of a case on how a brand can rebuild its relevance with customers. The risk is that a diary is a chore. If it is hard to open or confusing, people stop answering.</p>
           <p style="margin-top:0.75rem;">So I built the diary itself. I decided what the app needed to do, drew the wireframes, and wrote the participant copy. An AI coding assistant helped me turn those decisions into the working app.</p>
         </div>
 
@@ -2524,7 +2594,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-moirai" role="article" aria-labelledby="case-moirai-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 10 of 12</span><span class="card-type-text">Game UX &middot; Side Project &middot; HF770 Coursework</span></div>
+        <div class="card-type"><span class="card-num">Project 12 of 14</span><span class="card-type-text">Game UX &middot; Side Project &middot; HF770 Coursework</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2616,7 +2686,6 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
         <div class="card-section">
           <div class="card-section-title">Accessibility</div>
-          <p>Accessibility shaped the design from the start, not as a final check.</p>
           <div class="findings-list">
             <div class="finding-item"><div class="finding-num">1</div><div class="finding-text"><strong>Contrast fixed before anything else</strong><span>The game&rsquo;s terracotta (#c1502e) measured 3.69:1 on the panel color, which fails for text. I lightened it to #e8836a (6.53:1) and the teal to #5fb8b1, then checked the rest with the WebAIM Contrast Checker.</span></div></div>
             <div class="finding-item"><div class="finding-num">2</div><div class="finding-text"><strong>Color is never the only clue</strong><span>Status is an icon, words, and a heavier frame. Health is a number and a bar. Yield is underlined. The sprites are decoration and carry no information.</span></div></div>
@@ -2655,7 +2724,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-badge" role="article" aria-labelledby="case-badge-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 11 of 12</span><span class="card-type-text">Print Design &middot; Event Materials</span></div>
+        <div class="card-type"><span class="card-num">Project 13 of 14</span><span class="card-type-text">Print Design &middot; Event Materials</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2719,7 +2788,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
 
     <div class="project-card" id="case-site" role="article" aria-labelledby="case-site-title">
       <div class="card-top-bar">
-        <div class="card-type"><span class="card-num">Project 12 of 12</span><span class="card-type-text">Product Design &middot; Self-Initiated Project</span></div>
+        <div class="card-type"><span class="card-num">Project 14 of 14</span><span class="card-type-text">Product Design &middot; Self-Initiated Project</span></div>
         <div class="card-badge">Individual Project</div>
       </div>
       <div class="card-body">
@@ -2738,7 +2807,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
           <div class="result-statement">Replaced one long, ever-growing page with a three-page site: a short home page that answers the first questions, a work page with full case studies, and an about page with the full story. Visitors get the short version first and the detail only if they want it.</div>
           <div class="impact-row">
             <div class="impact-box"><div class="impact-pct">3</div><div class="impact-desc">pages (home, work, about) replacing a single long scroll</div></div>
-            <div class="impact-box"><div class="impact-pct">9</div><div class="impact-desc">case studies, each opening with its result before the process</div></div>
+            <div class="impact-box"><div class="impact-pct">14</div><div class="impact-desc">case studies, each opening with its result before the process</div></div>
             <div class="impact-box"><div class="impact-pct">65+</div><div class="impact-desc">published updates since the first version on May 27, 2026</div></div>
           </div>
         </div>
@@ -2803,7 +2872,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
                   <div class="ia-chips"><div class="ia-chip">Hero</div><div class="ia-chip">Case study previews</div><div class="ia-chip">Additional work</div><div class="ia-chip">About teaser</div><div class="ia-chip">Contact</div></div>
                 </div>
                 <div class="ia-page"><strong>Work</strong>
-                  <div class="ia-chips"><div class="ia-chip">Twelve case studies</div></div>
+                  <div class="ia-chips"><div class="ia-chip">Fourteen case studies</div></div>
                 </div>
                 <div class="ia-page"><strong>About</strong>
                   <div class="ia-chips"><div class="ia-chip">Background</div><div class="ia-chip">Experience &amp; research</div></div>
@@ -2897,7 +2966,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
             <div class="wf-mobile-copy">
               <strong style="display:block;font-size:0.88rem;font-weight:600;color:#ffffff;margin-bottom:0.4rem;">Mobile</strong>
               <ol class="wf-notes">
-                <li>A hamburger menu replaces the navigation links on small screens</li>
+                <li>A bottom tab bar replaces the navigation links on phones, and case studies open with the summary first</li>
                 <li>Sections stack into a single column with full-width buttons</li>
                 <li>Wide content, like the customer journey map, scrolls sideways instead of shrinking until it is unreadable</li>
               </ol>
@@ -2926,7 +2995,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
               <div class="finding-num">3</div>
               <div class="finding-text">
                 <strong>One palette and two readable typefaces</strong>
-                <span>Navy and bright blue throughout, Syne for headlines to give the site some personality, and Inter for body text so long case studies stay easy to read.</span>
+                <span>Navy and bright blue throughout. Inter for headlines and body text, with a serif italic accent in the hero, chosen for readability (contrast checked to WCAG AAA).</span>
               </div>
             </div>
             <div class="finding-item">
@@ -2947,7 +3016,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
               <div class="finding-num">6</div>
               <div class="finding-text">
                 <strong>Real content, protected clients</strong>
-                <span>A real headshot and real project screenshots, with client names and identifying details redacted and a note in the footer saying so.</span>
+                <span>A real headshot and real project screenshots. Client names and details are withheld where an agreement or confidentiality requires it.</span>
               </div>
             </div>
           </div>
@@ -2963,6 +3032,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
             <div class="tl-row"><div class="tl-date">Aug 19, 2026</div><div class="tl-text"><strong>Motion that respects the visitor</strong><span>Added page transitions and turned all animation off for visitors who prefer reduced motion.</span></div></div>
             <div class="tl-row"><div class="tl-date">Oct 5, 2026</div><div class="tl-text"><strong>New case study</strong><span>Added the dental care research project to the work page and home previews.</span></div></div>
             <div class="tl-row"><div class="tl-date">Oct 16, 2026</div><div class="tl-text"><strong>Journey map alignment</strong><span>Found that the stage cards in the customer journey map sat at different heights, then rebuilt them to share rows so each label, quote, tag, and description lines up across all seven stages.</span></div></div>
+            <div class="tl-row"><div class="tl-date">Dec 13, 2026</div><div class="tl-text"><strong>Accessibility and phone pass</strong><span>Raised text contrast to WCAG AAA, replaced the custom cursor and hard-to-read hero type, and added a phone layout with a bottom tab bar and summary-first case studies.</span></div></div>
           </div>
         </div>
 
