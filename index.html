@@ -1460,7 +1460,12 @@ nav {
   .preview-grid .preview-card.tier-3{grid-column:span 3}
 }
 @media (min-width:1280px){ .preview-grid .preview-card.tier-3{grid-column:span 3} }
-.preview-card.no-thumb{border-top:4px solid #6f8fd0}
+.preview-panel{margin:-1.75rem -1.75rem 1.25rem;aspect-ratio:16/10;border-radius:16px 16px 0 0;border-bottom:1px solid #2e4a7d;background:#0a1530;display:flex;flex-direction:column;justify-content:space-between;padding:1.25rem 1.5rem}
+.pp-tag{align-self:flex-start;font-size:0.72rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;border:1px solid #6f8fd0;border-radius:999px;padding:0.3rem 0.75rem}
+.pp-stats{display:flex;gap:2rem}
+.pp-num{display:block;font:800 3.2rem/1 'Inter',sans-serif;color:#ffffff;letter-spacing:-0.03em}
+.pp-lbl{display:block;font-size:0.85rem;color:#ffffff;margin-top:0.35rem}
+.no-thumb .preview-stats{display:none}
 .preview-card.no-thumb .preview-title{font-size:1.2rem}
 .preview-card.no-thumb .pstat-num{font-size:1.9rem}
 </style>
@@ -1633,6 +1638,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
       </a>
 
       <a href="work.html#case-oss" class="preview-card tier-2 no-thumb">
+        <div class="preview-panel" aria-hidden="true"><span class="pp-tag">Confidential client work</span><div class="pp-stats"><div><span class="pp-num">16</span><span class="pp-lbl">Focus group participants</span></div><div><span class="pp-num">4</span><span class="pp-lbl">Interviews</span></div></div></div>
         <div class="preview-body">
         <div class="preview-type">UX Research &middot; Bentley UXC</div>
         <h3 class="preview-title">Student Engagement Tracking and AI</h3>
@@ -1643,6 +1649,7 @@ a[download][href*="Resume"] { background: #0f3d99 !important; border-color: #0f3
       </a>
 
       <a href="work.html#case-modules" class="preview-card tier-2 no-thumb">
+        <div class="preview-panel" aria-hidden="true"><span class="pp-tag">Confidential client work</span><div class="pp-stats"><div><span class="pp-num">12</span><span class="pp-lbl">Usability tests</span></div><div><span class="pp-num">2</span><span class="pp-lbl">Findings rounds</span></div></div></div>
         <div class="preview-body">
         <div class="preview-type">Usability Testing &middot; Bentley UXC &middot; NDA</div>
         <h3 class="preview-title">Usability Testing for Business Workflow Modules</h3>
